@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "device": "xiaomi/dada",
+  "model": "Xiaomi 15",
+  "soc": "SM8750",
+  "status": "reference",
+  "slots": {
+    "a": "NexusHyper 4.1.2",
+    "b": "PixelOS 17.0-20261023-0709"
+  },
+  "kernel_base": "android15-6.6-2026-01_r1",
+  "patches": [
+    {
+      "path": "devices/xiaomi/dada/kernel/P1-0001-required-vendor-interfaces.patch",
+      "sha256": "6cd9bca67c3c1c17d9676f5b55e831d3a885d376b62a2320b3df0fe48917a38d"
+    },
+    {
+      "path": "kernel/patches/P2-0001-dm-thin-inline-crypto.patch",
+      "sha256": "ec7c88459ef126005e92925bd36cd1a73515435dacb189fb0a27e798ab7b30cd"
+    },
+    {
+      "path": "devices/xiaomi/dada/kernel/P10-0002-os4-412-interfaces-complete.patch",
+      "sha256": "2b7f1dd90f600f762c45ada630fe18be66db5ad2808f8314c65dea7eb204be30"
+    },
+    {
+      "path": "devices/xiaomi/dada/kernel/P16-0001-selinux-netlink-complete.patch",
+      "sha256": "3bc438f1109bdf9104ded2b2396a4dc300cb06cedcc3485f9ed8b061dd7fb2be"
+    },
+    {
+      "path": "kernel/patches/P16-0002-thin-metadata-checkpoint.patch",
+      "sha256": "e994c50eadc05ed3a0e0d97b2968dc0fafa5bab770a2148e5f4f75086d739683"
+    },
+    {
+      "path": "kernel/patches/P16-0003-thin-capacity-marker.patch",
+      "sha256": "0d3577fec34c883990db4eaa5d5b839b874211ebe9404241e3651b8cfde84391"
+    },
+    {
+      "path": "kernel/patches/P16-0004-thin-metadata-reserve-32m.patch",
+      "sha256": "6d699910216e06377c5a02cdaae7fefcc2eeeac64b666d23fe2fd4512186c06a"
+    },
+    {
+      "path": "kernel/patches/P16-0005-shared-pool-statfs.patch",
+      "sha256": "ece726a171196fb388437efe6ccab3bb849d752e26d36a05297cd04d86918e16"
+    },
+    {
+      "path": "kernel/patches/P16-0006-thin-backing-lease.patch",
+      "sha256": "5b18152d1817c8dd1c3e5ec987433a8f591cc6944134f71cb0602d4826b043ee"
+    },
+    {
+      "path": "kernel/patches/P16-0007-f2fs-backing-envelope.patch",
+      "sha256": "58114686fd0355d7f3e15f4ef080993f9f05b629a2779799a344acbc4e6444a7"
+    },
+    {
+      "path": "kernel/patches/P16-0008-f2fs-single-section-growth.patch",
+      "sha256": "92148c57cff96d0cff3ca69f340f55344a0bc950c7188deed797787d210d24cf"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+// Android-Ultimate-MultiBoot
+// Copyright 2026 Xiaomi15-MultiOS Contributors
+//
+// Original project:
+// https://github.com/Blue-ISE/Android-Ultimate-MultiBoot
+// Based on: https://github.com/Blue-ISE/Xiaomi15-MultiOS
+//
+// SPDX-License-Identifier: Apache-2.0
+
+filegroup {
+    name: "multios_existing_thin_profile_source",
+    srcs: ["native/thin_profile.c"],
+    visibility: ["//vendor/multios/android/startup:__pkg__"],
+}

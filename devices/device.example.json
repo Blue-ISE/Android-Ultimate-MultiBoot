@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "device": "example/demo",
+  "model": "Example phone",
+  "soc": "unknown",
+  "status": "proposal",
+  "slots": {
+    "a": "unknown",
+    "b": "unknown"
+  },
+  "kernel_base": "unknown",
+  "patches": []
+}

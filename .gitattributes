@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.patch text eol=lf -whitespace
+*.sh text eol=lf
+manager/ksu/third_party/** -whitespace
+LICENSE* -whitespace
+LICENSES/** -whitespace
+manager/ksu/webroot/kernelsu.js -whitespace
